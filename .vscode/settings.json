@@ -1,0 +1,8 @@
+{
+    // Ensure VS Code uses the correct virtual environment interpreter
+    "python.defaultInterpreterPath": "${workspaceFolder}\\myenv\\Scripts\\python.exe",
+    "python.pythonPath": "${workspaceFolder}\\myenv\\Scripts\\python.exe",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}"
+    ]
+}
